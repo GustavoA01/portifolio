@@ -116,8 +116,6 @@ export const projects: Project[] = [
       'TanStack Query',
       'React Hook Form',
       'Zod',
-      'Jest',
-      'Testing Library',
     ],
   },
   {

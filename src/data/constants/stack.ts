@@ -26,4 +26,5 @@ export const projectBaseStack = [
   'Tailwind CSS',
   'shadcn/ui',
   'Jest',
+  'Testing Library',
 ];
